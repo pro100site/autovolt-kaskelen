@@ -160,7 +160,8 @@ details p{margin:10px 0 0;color:#BCCBD5;font-size:.94rem}
 .foot .wrap{display:flex;flex-direction:column;gap:10px}
 .foot p{margin:0;font-size:.82rem;color:var(--mute)}
 .foot a{color:var(--ice);border-bottom:1px solid var(--line2)}
-.foot .made{font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:#6D8290}
+.foot .made{display:inline-block;font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:#6D8290;text-decoration:none;border-bottom:1px solid rgba(109,130,144,.45);transition:color .18s,border-color .18s}
+.foot .made:hover{color:var(--volt);border-color:var(--volt)}
 
 /* sticky */
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(10,16,23,.95);border-top:1px solid var(--line2);backdrop-filter:blur(10px)}
@@ -341,7 +342,7 @@ details p{margin:10px 0 0;color:#BCCBD5;font-size:.94rem}
   <div class="wrap">
     <p><b style="color:var(--text)">AutoVolt</b> — автоэлектрика, компьютерная диагностика, автосигнализации. Каскелен, проспект Абылай хана, 49.</p>
     <p><a href="tel:+77072777743" style="border:0;color:var(--volt)">+7 707 277 77 43</a></p>
-    <p class="made">Сайт создан бесплатно · FNT AI — внедряем ИИ в бизнес</p>
+    <a class="made" href="https://fntai.org" target="_blank" rel="noopener">Сайт создан бесплатно · FNT AI — внедряем ИИ в бизнес</a>
   </div>
 </footer>
 
